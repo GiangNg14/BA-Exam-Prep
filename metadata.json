@@ -1,0 +1,8 @@
+{
+  "name": "CBAP/ITBA Exam Admin Portal",
+  "description": "A comprehensive administration system for the ITBA exam preparation platform, featuring real-time monitoring, question bank management with AI assistance, CRM, and financial reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
